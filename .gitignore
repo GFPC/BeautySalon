@@ -1,0 +1,15 @@
+node_modules
+dist
+.aiox
+dist-ssr
+*.local
+.env
+.env.*
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vercel
